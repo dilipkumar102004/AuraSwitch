@@ -1,10 +1,10 @@
 ### Project Details
 - **a. Project Title:** AuraSwitch: Edge AI Touchless Hand Gesture Controller
 - **b. Team Members:**
-  - Dilip Kumar — `1BM26SCS001`
+  - 'Dilip Kumar' — `1BM26SCS001`
   - `Thanushree V` — `1BM26SCS012`
   - `Ananya B T` — `1BM26SCS004`
-- **c. Project Guide:** `[Dr.Umadevi V]`, `[Professor]`, Dept. of CSE, BMSCE
+- **c. Project Guide:** `Dr.Umadevi V`,`Professor`, Dept. of CSE, BMSCE
 - **d. College Affiliation:** Postgraduate, 1st semester, Department of Computer Science and Engineering, B.M.S. College of Engineering, P.O. Box No.: 1908, Bull Temple Road, Bengaluru, Karnataka, 560019, India
 - **e. Project Duration:** Oct-2026 to Jan-2027.
 
