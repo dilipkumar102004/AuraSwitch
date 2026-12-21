@@ -97,6 +97,3 @@
 - Add an **OLED display** on the I2C bus to show real-time recognized gesture icons and confidence percentages.
 - Expand training data for `swipe_up` and apply **knowledge distillation** from a deeper teacher network to push overall accuracy past `95%`.
 - Add cross-platform support (Windows/Linux) alongside macOS `osascript`.
-
-## License
-MIT License
