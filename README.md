@@ -1,3 +1,13 @@
+### Project Details
+- **a. Project Title:** AuraSwitch: Edge AI Touchless Hand Gesture Controller
+- **b. Team Members:**
+  - Dilip Kumar — `[1BM26SCS001]`
+  - `Thanushree V` — `[1BM26SCS012]`
+  - `[Ananya B T]` — `[1BM26SCS004]`
+- **c. Project Guide:** `[Dr.Umadevi V]`, `[Professor]`, Dept. of CSE, BMSCE
+- **d. College Affiliation:** Postgraduate, 1st semester, Department of Computer Science and Engineering, B.M.S. College of Engineering, P.O. Box No.: 1908, Bull Temple Road, Bengaluru, Karnataka, 560019, India
+- **e. Project Duration:** Oct-2026 to Jan-2027.
+
 # AuraSwitch: Edge AI Touchless Hand Gesture Controller
 
 **AuraSwitch** is a low-latency, fully offline Edge AI hand gesture recognition system built on an **ESP32 WROOM** microcontroller and an **APDS-9960** optical gesture sensor. It runs a quantized (`int8`) **1D Convolutional Neural Network (1D CNN)** directly on-device via Edge Impulse's **EON™ Compiler** to control macOS system actions (presentation slides, volume, and media playback) in real time with zero cloud dependency.
